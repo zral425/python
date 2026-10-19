@@ -1,0 +1,12 @@
+a=input()
+b=input()
+if(a=="1"):
+    if(b=="1"):
+        print('话费查询\n')
+    else:
+        print('账单查询\n')
+else:
+    if(b=="1"):
+        print('话费充值\n')
+    else:
+        print('流量套餐\n')
