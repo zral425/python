@@ -1,0 +1,12 @@
+scores=list(map(int,input().split()))
+print(len(scores))
+print(max(scores))
+print(min(scores))
+avg=sum(scores)/len(scores)
+print("%.2d"%avg)
+scores.append(95)
+scores.sort()
+print(scores)
+print(scores[2:6])
+fail_list=[x for x in scores if x <60]
+print(fail_list)
